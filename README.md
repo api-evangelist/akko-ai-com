@@ -1,4 +1,4 @@
-# AKKO MCP server for Trino
+# AKKO
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AKKO MCP server for Trino is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://akko-ai.com/
+AKKO provides a sovereign data and AI platform designed in France, offering a self‑hosted, Kubernetes‑based solution. It includes a federated SQL engine powered by Trino, an Iceberg lakehouse, data catalog, business intelligence tools, notebooks, orchestration, and governed AI capabilities. The platform emphasizes data ownership, privacy, and compliance, targeting sectors such as finance, public, and healthcare.
+
+**Areas:** Data Platform · Sovereign AI · Kubernetes · Trino · Open Source
+
+## AKKO on APIs.io
+
+Everything profiled for AKKO is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/akko-ai-com/](https://apis.io/providers/akko-ai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [akko-mcp-trino](https://apis.io/apis/akko-ai-com/akko-mcp-trino/) — Governed MCP server for Trino, providing read‑only access with identity‑aware tool calls.
+- [AKKO API](https://apis.io/apis/akko-ai-com/akko-ai-com-api/) — AKKO API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AKKO API Rules](https://apis.io/rules/akko-ai-com/akko-ai-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AKKO Domain Security](https://apis.io/security/akko-ai-com/akko-ai-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://akko-ai.com/)
+- [Documentation](https://docs.akko-ai.com/)
+- [Blog](https://akko-ai.com/blog/)
+- [Security](https://github.com/AKKO-p/akko-mcp-trino/security/policy)
+- [Terms of service](https://akko-ai.com/mentions-legales/)
+- [GitHub](https://github.com/AKKO-p)
+
+## API Evangelist rating
+
+**Kin Score 33.3** — thin · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 38.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 8.5 |
+
+**Agent readiness 15.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 15.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/akko-ai-com/](https://apis.io/providers/akko-ai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AKKO: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/akko-ai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
